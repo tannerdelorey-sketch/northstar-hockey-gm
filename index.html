@@ -8,6 +8,23 @@
 .dev-mark{display:inline-grid;place-items:center;flex-shrink:0;width:56px;height:56px;background:color-mix(in srgb,var(--club,#33557a) 16%,#152333);border:1px solid #3a5068;border-radius:10px;font-size:12px;font-weight:900;vertical-align:middle}.dev-mark.tiny{width:30px;height:30px;border-radius:6px;font-size:9px}.dev-mark img{width:86%;height:86%;object-fit:contain;filter:drop-shadow(0 1px 2px #0005)}.dev-mark [hidden]{display:none!important}.team-cell{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}.reference{padding:10px;border:1px solid #33485f;border-radius:12px;margin-top:12px}.reference img{width:100%;height:auto;border-radius:7px}.reference [hidden]{display:none!important}.jviews{background:radial-gradient(ellipse at center,#42566b,#172637 85%);padding:10px 2px}.jviews .jersey-svg{max-width:330px}.jviews.single .jersey-svg{max-width:420px}.ns-real-kit{padding:10px;background:#dbe0e6;color:#15233a;border-radius:10px;margin-bottom:10px}.ns-real-kit img{width:100%;border-radius:6px}.ns-real-kit summary{cursor:pointer;font-weight:700;padding:6px}.ns-real-kit .small{color:#34485e}.ns-real-kit [hidden]{display:none!important}.ns-hub-hero{background:linear-gradient(115deg,color-mix(in srgb,var(--club) 42%,#102034),#101925 75%);border:1px solid #3c536c;border-radius:14px;padding:20px;margin-bottom:14px}.ns-hub-hero-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.ns-hub-chip{background:#ffffff15;border:1px solid #ffffff30;border-radius:6px;padding:6px 10px;font-weight:700}.ns-hub-match{display:grid;grid-template-columns:1fr .7fr 1fr;gap:12px;align-items:center;text-align:center;padding:22px 0}.ns-hub-match>div{display:grid;justify-items:center;gap:5px}.ns-hub-match .crest.big{width:82px;height:82px}.ns-hub-vs b{font-size:34px;line-height:1}.ns-hub-match span,.ns-hub-match small{color:#c3d2e5;font-size:12px}.ns-hub-section{margin:14px 0}.ns-hub-section h2{margin:0 0 10px}.ns-hub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ns-hub-tile{display:flex;align-items:center;text-align:left;gap:10px;padding:13px 10px;border:1px solid #33465c;background:#1c2b3e;min-height:72px}.ns-hub-tile:hover{border-color:var(--brand,#6998dd);background:#243a54}.ns-hub-tile span:nth-child(2){min-width:0;flex:1}.ns-hub-tile b{display:block;font-size:13px}.ns-hub-tile small{display:block;font-size:10px;color:#acbdd1;font-weight:400;margin-top:4px}.ns-hub-icon{font-size:24px;line-height:1;color:#7baef0}.ns-hub-arrow{font-size:18px;color:#8d9eb1}.ns-match-widgets{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:10px;margin:14px 0}.ns-match-widgets .card{min-width:0}.ns-match-widgets .tablebox{overflow:auto}.ns-match-widgets td,.ns-match-widgets th{padding:6px}.ns-league-strip{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.ns-league-strip button{flex:1;min-width:105px;text-align:left}.ns-league-strip small{display:block;font-size:10px;color:#aabbd0}.ns-history-stack{display:grid;gap:12px}.ns-ticker{display:flex;gap:12px;align-items:center;padding:11px;margin:14px 0;background:#122139;border:1px solid #314964;border-radius:8px;overflow:hidden}.ns-ticker b{color:#75b7ff;flex-shrink:0;font-size:11px}.ns-ticker span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:12px}.ns-dev-hub{margin:14px 0}@media(max-width:1050px){.ns-match-widgets{grid-template-columns:1fr 1fr}.ns-match-widgets>.card:last-child{grid-column:1/-1}}@media(max-width:620px){.ns-hub-hero{padding:12px}.ns-hub-match{gap:6px;padding:14px 0}.ns-hub-match .crest.big{width:60px;height:60px}.ns-hub-match h2{font-size:15px}.ns-hub-grid{grid-template-columns:1fr 1fr}.ns-hub-tile{padding:9px 7px;min-height:62px;gap:6px}.ns-hub-icon{font-size:20px}.ns-hub-tile b{font-size:12px}.ns-hub-tile small{font-size:10px}.ns-match-widgets{grid-template-columns:1fr}.ns-match-widgets>.card:last-child{grid-column:auto}.ns-league-strip button{min-width:120px}.ns-hub-tile .ns-hub-arrow{display:none}}
 .ns-kit-info{padding:12px;border:1px solid var(--line);border-radius:10px;background:#0d1724;margin:10px 0}.ns-kit-info a{font-size:13px;color:var(--blue)}.ns-prospect-photo{margin:10px 0}.ns-prospect-photo img{display:block;width:100%;max-height:310px;object-fit:contain;background:#202c3a;border-radius:8px}.ns-prospect-photo img[hidden]{display:none}.ns-prospect-photo figcaption{font-size:11px;color:var(--muted);margin-top:5px}.ns-edit-label{margin:12px 0 5px}.ns-prospect-gear{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0 12px;text-align:center}.ns-prospect-gear svg{display:block;width:100%;height:64px;margin:0 auto 5px}.ns-prospect-gear small{font-size:11px;color:var(--muted)}
 .ns-assistant-card{margin:12px 0 16px}.ns-assistant-card .cards{margin:12px 0}.ns-assistant-card .split-stat{gap:8px;align-items:center}.ns-assistant-card input[type=checkbox]{width:20px;height:20px;flex-shrink:0}
+
+/* Close view is an independent full-screen grid; switching tabs never extends the page. */
+html.nsc-active,html.nsc-active body,html.nsc-active #app{height:100%;width:100%;overflow:hidden;overscroll-behavior:none}
+.nsc-screen{height:100vh;height:100dvh;max-height:100%;max-width:1550px;margin:auto;box-sizing:border-box;overflow:hidden;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:6px;padding:calc(7px + env(safe-area-inset-top,0px)) max(7px,env(safe-area-inset-right,0px)) calc(7px + env(safe-area-inset-bottom,0px)) max(7px,env(safe-area-inset-left,0px));background:radial-gradient(ellipse at top,#1b324c,#0b1420 70%);color:#f0f6ff;line-height:1.15;font-size:12px}
+.nsc-header,.nsc-sub,.nsc-panelhead{display:flex;justify-content:space-between;align-items:center;gap:6px;min-width:0}.nsc-title{display:flex;align-items:center;gap:7px;min-width:0}.nsc-title>span{font-size:23px;color:#a3d0ff}.nsc-title>div{min-width:0}.nsc-title b,.nsc-title small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nsc-title b{font-size:clamp(12px,2vw,19px);letter-spacing:.03em}.nsc-title small,.nsc-sub,.nsc-panelhead span{font-size:10px;color:#a3b8ce}.nsc-sub>span:nth-child(2){text-align:center;flex:1}.nsc-sub>span:last-child{white-space:nowrap}
+.nsc-screen button{box-sizing:border-box;min-width:0;touch-action:manipulation;line-height:1.12}.nsc-header button{font-size:11px;padding:6px 9px;white-space:nowrap}
+.nsc-main{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(220px,1fr);gap:7px;min-height:0;overflow:hidden}.nsc-board,.nsc-detail{background:#111e2c;border:1px solid #34475d;border-radius:9px;padding:7px;min-height:0;min-width:0;overflow:hidden;display:grid;gap:4px}.nsc-board{grid-template-rows:auto minmax(0,1fr)}.nsc-panelhead b{font-size:clamp(11px,1.6vw,16px);white-space:nowrap}.nsc-panelhead span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right}
+.nsc-bracket{display:grid;grid-template-columns:minmax(0,1fr) minmax(54px,.48fr) minmax(0,1fr);gap:5px;min-height:0}.nsc-conf{display:grid;grid-template-rows:auto minmax(0,1fr);min-height:0;min-width:0;gap:3px}.nsc-conf h3{font-size:10px;text-align:center;letter-spacing:.08em;color:#b8cbe0;margin:0}.nsc-tree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;min-height:0}.nsc-col{display:grid;grid-template-rows:auto minmax(0,1fr);gap:2px;min-width:0;min-height:0}.nsc-col>small{text-align:center;font-size:8px;color:#91aac3}.nsc-matches{display:flex;flex-direction:column;justify-content:space-around;gap:2px;min-height:0;min-width:0}
+button.nsc-series{width:100%;display:grid;grid-template-rows:repeat(2,minmax(0,1fr));gap:1px;border:1px solid #3a5069!important;background:#1b2c40!important;border-radius:4px!important;padding:2px 3px!important;min-height:0;font-size:clamp(9px,1.15vw,12px)!important;line-height:1.05;flex:0 1 auto;color:#e8f2ff;text-align:left;font-variant-numeric:tabular-nums}.nsc-series:disabled{opacity:.5}.nsc-series.own{border-color:#628dc4!important}.nsc-series.chosen{background:#294f76!important;border-color:#a6d7ff!important;box-shadow:0 0 0 1px #a6d7ff inset}.nsc-series.done:not(.chosen){background:#132231!important}.nsc-teamrow{display:flex;justify-content:space-between;align-items:center;gap:2px;white-space:nowrap;min-width:0}.nsc-teamrow span{overflow:hidden;text-overflow:ellipsis}.nsc-teamrow.lost{opacity:.42}.nsc-teamrow.mine span{color:#a9d7ff;font-weight:900}.nsc-teamrow b{font-size:inherit!important;letter-spacing:0}
+.nsc-final{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;min-width:0}.nsc-final>b,.nsc-final>small{font-size:9px;line-height:1.15}.nsc-final>small{color:#a6bacd}.nsc-trophy{font-size:23px}
+.nsc-detail{grid-template-rows:auto auto minmax(0,1fr)}.nsc-scorecard{display:grid;gap:4px;min-width:0}.nsc-scorecard .nsc-panelhead b{font-size:11px}.nsc-scorecard .nsc-panelhead span{font-size:10px}.nsc-score{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;gap:4px}.nsc-scoreteam{display:grid;justify-items:center;gap:1px;font-size:10px}.nsc-scoreteam .crest,.nsc-null{width:36px;height:36px;border-radius:8px}.nsc-null{background:#203348;display:grid;place-items:center}.nsc-score>div:nth-child(2){display:grid;gap:1px}.nsc-score strong{font-size:clamp(24px,3.5vw,38px);font-variant-numeric:tabular-nums}.nsc-score i{font-style:normal;color:#7389a2;margin:0 3px}.nsc-score small{font-size:9px;color:#a4b9d0}.nsc-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.nsc-tabs button{font-size:11px;padding:4px 2px;border-radius:5px}.nsc-tabs button.chosen{background:#25496f;border-color:#75a3d3;color:#d2e9ff}.nsc-detailbody{min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;gap:2px}.nsc-label{font-size:9px;font-weight:700;color:#a7bed6}.nsc-stars,.nsc-mini-stats{display:flex;flex-direction:column;gap:1px;min-height:0}.nsc-star{display:grid;grid-template-columns:12px 21px minmax(0,1fr) auto;align-items:center;gap:4px;padding:1px 0;min-height:0;border-bottom:1px solid #2a3a4c}.nsc-star .crest{width:20px;height:20px;border-radius:4px}.nsc-star>div:nth-last-child(2){min-width:0}.nsc-star b,.nsc-star small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.nsc-star b{font-size:11px}.nsc-star small{font-size:8px;color:#a0b4c8}.nsc-star strong{font-size:10px;color:#eed19b;white-space:nowrap}.nsc-rank{font-weight:900;color:#f2cc83;text-align:center}.nsc-pair,.nsc-leader{display:grid;align-items:center;gap:4px;padding:2px 0;border-bottom:1px solid #293c50;font-size:11px;min-height:0}.nsc-pair{grid-template-columns:1fr 1.5fr 1fr;text-align:center}.nsc-pair span,.nsc-leader span{font-size:10px;color:#a4b8ce}.nsc-leader{grid-template-columns:1fr 1.3fr auto}.nsc-leader b{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.nsc-leader strong{color:#c8e2ff}.nsc-note{font-size:10px;color:#a3b8ce}
+.nsc-footer{display:flex;gap:5px;min-width:0}.nsc-footer button{flex:1;min-height:32px;font-size:11px;padding:6px 3px;white-space:nowrap}.nsc-footer button.primary{flex:1.4}.nsc-league{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;align-content:space-evenly;min-height:0}.nsc-leaguegame{display:grid;grid-template-columns:1fr auto 1fr;gap:3px;text-align:center;padding:3px;border:1px solid #2b4158;border-radius:4px;font-size:10px}.nsc-leaguegame.own{background:#25486e;border-color:#8fbce9}.nsc-launch{display:flex;justify-content:flex-end;margin-bottom:8px}
+@media(min-width:900px) and (min-height:560px){.nsc-screen{padding:15px;gap:10px}.nsc-main{gap:12px}.nsc-board,.nsc-detail{padding:12px;gap:7px}.nsc-bracket{gap:10px}.nsc-tree{gap:8px}.nsc-conf h3{font-size:13px}.nsc-col>small{font-size:11px}.nsc-series{font-size:14px!important;padding:6px!important}.nsc-scoreteam .crest{width:60px;height:60px}.nsc-star{grid-template-columns:20px 38px 1fr auto;gap:7px}.nsc-star .crest{width:36px;height:36px}.nsc-star b{font-size:15px}.nsc-star small,.nsc-star strong{font-size:12px}.nsc-pair,.nsc-leader{font-size:14px}.nsc-pair span,.nsc-leader span{font-size:12px}.nsc-tabs button{padding:7px}.nsc-footer button{min-height:40px;font-size:14px}}
+@media(max-width:680px) and (orientation:portrait){.nsc-screen{gap:4px}.nsc-main{grid-template-columns:1fr;grid-template-rows:minmax(0,1.22fr) minmax(0,1fr);gap:4px}.nsc-board,.nsc-detail{padding:5px;gap:3px}.nsc-bracket{grid-template-columns:minmax(0,1fr) 62px;grid-template-rows:repeat(2,minmax(0,1fr));gap:3px 5px}.nsc-bracket>.nsc-conf:first-child{grid-column:1;grid-row:1}.nsc-final{grid-column:2;grid-row:1/3}.nsc-bracket>.nsc-conf:last-child{grid-column:1;grid-row:2}.nsc-conf h3{text-align:left;font-size:8px}.nsc-col>small{font-size:7px}.nsc-series{font-size:9px!important;padding:1px 3px!important}.nsc-panelhead span{font-size:9px}.nsc-scoreteam .crest,.nsc-null{width:28px;height:28px}.nsc-score strong{font-size:25px}.nsc-scorecard .nsc-panelhead b,.nsc-scorecard .nsc-panelhead span{font-size:9px}.nsc-scoreteam{font-size:9px}.nsc-star .crest{width:17px;height:17px}.nsc-star{grid-template-columns:11px 18px 1fr auto;gap:3px}.nsc-star small{display:none}.nsc-star b,.nsc-star strong{font-size:10px}.nsc-pair,.nsc-leader{padding:1px 0;font-size:10px}.nsc-pair span,.nsc-leader span{font-size:9px}.nsc-tabs button{font-size:10px;padding:3px}.nsc-footer button{font-size:10px;min-height:32px}.nsc-final>b,.nsc-final>small{font-size:8px}}
+@media(max-height:600px) and (orientation:portrait){.nsc-main{grid-template-rows:minmax(0,1.15fr) minmax(0,1fr)}.nsc-title small,.nsc-sub{font-size:9px}.nsc-board,.nsc-detail{padding:3px;gap:2px}.nsc-col>small{display:none}.nsc-col{grid-template-rows:minmax(0,1fr)}.nsc-series{font-size:8px!important;gap:0;padding:1px 2px!important}.nsc-conf{gap:1px}.nsc-matches{gap:1px}.nsc-scoreteam .crest{width:23px;height:23px}.nsc-score strong{font-size:21px}.nsc-score small{font-size:8px}.nsc-label{font-size:8px}.nsc-star .crest{width:14px;height:14px}.nsc-star{grid-template-columns:10px 15px 1fr auto;padding:0}.nsc-star b,.nsc-star strong{font-size:9px}.nsc-pair,.nsc-pair span{font-size:9px}.nsc-footer button{min-height:29px;padding:4px 2px}}
+@media(max-height:530px) and (orientation:landscape){.nsc-screen{gap:3px;padding-top:4px;padding-bottom:4px}.nsc-title b{font-size:13px}.nsc-title small,.nsc-sub{font-size:9px}.nsc-main{grid-template-columns:minmax(0,1.8fr) minmax(175px,1fr);gap:4px}.nsc-board,.nsc-detail{padding:4px;gap:2px}.nsc-series{font-size:9px!important;padding:1px 3px!important}.nsc-scoreteam .crest{width:27px;height:27px}.nsc-score strong{font-size:23px}.nsc-tabs button{padding:3px 1px;font-size:10px}.nsc-star small{display:none}.nsc-star .crest{width:16px;height:16px}.nsc-star{grid-template-columns:10px 17px 1fr auto;padding:0}.nsc-footer button{min-height:28px;padding:4px 2px}.nsc-scorecard .nsc-panelhead b,.nsc-scorecard .nsc-panelhead span{font-size:9px}}
+
 </style></head><body><div id="app"></div><div id="overlay"></div><div id="toast"></div><script>// NHL club identities and independent editable uniform approximations.
 // Each entry: city, team, abbreviation, home base, home stripe, trim, conference, division,
 // alternate base/stripe, Hometown Remix base/stripe/trim, pattern, motif, official reference image ID/time.
@@ -1093,4 +1110,129 @@ const nsAssistantOldSettings=settingsPage;
 settingsPage=function(){let html=nsAssistantOldSettings();return html.replace('<h2>Career options</h2>','<h2>Career options</h2>'+nsAutoToggle())};
 const nsAssistantOldNextAction=nextAction;
 nextAction=function(){if(S.phase==='draft')return btn('Draft board',"go('Scouting & draft')")+btn('Sim draft ▸',"nsRunDraft('all')",'primary');return nsAssistantOldNextAction()};
+
+
+// V9: close-view playoff hub. Scores and stars are generated by the simulation, not live NHL results.
+const NS_PO_ROUND=['First round','Second round','Conference final','Stanley Cup final'];
+let nsCloseOpen=false,nsCloseDismiss=false,nsClosePick=null,nsCloseTab='Game';
+function nsPOStats(p,year){return p.nsPlayoffYear===year&&p.nsPlayoffStats?p.nsPlayoffStats:emptyStats()}
+const nsPOOldStats=addStats;
+addStats=function(s,t,goals,against,won,record,day){
+ if(record)return nsPOOldStats(s,t,goals,against,won,record,day);
+ const own=s.players.filter(p=>p.team===t),saved=own.map(p=>p.stats);
+ for(const p of own){if(p.nsPlayoffYear!==s.year||!p.nsPlayoffStats){p.nsPlayoffYear=s.year;p.nsPlayoffStats=emptyStats()}p.stats=p.nsPlayoffStats}
+ try{return nsPOOldStats(s,t,goals,against,won,true,day)}finally{own.forEach((p,i)=>p.stats=saved[i])}
+};
+const nsPOOldGame=game;
+game=function(s,a,b,record=true){
+ const tracked=!record||a===s.team||b===s.team,list=tracked?s.players.filter(p=>p.team===a||p.team===b):[],stats=p=>record?p.stats:nsPOStats(p,s.year),before=new Map(list.map(p=>[p.id,{...stats(p)}]));
+ const r=nsPOOldGame(s,a,b,record);if(!tracked)return r;
+ const played=list.map(p=>{let d={};for(const k of ['gp','g','a','shots','sa','sv','w'])d[k]=(stats(p)[k]||0)-(before.get(p.id)[k]||0);return {id:p.id,name:p.name,team:p.team,pos:p.pos,...d}}).filter(p=>p.gp>0);
+ const rank=p=>p.pos==='G'?(p.sa>=15?(p.sv/p.sa-.82)*22:0)+(p.w?.65:0)+(p.sa>0&&p.sv===p.sa?1.8:0):p.g*1.65+p.a*1.05+p.shots*.04+(p.team===r.winner?.12:0);
+ const ordered=played.slice().sort((x,y)=>rank(y)-rank(x)||y.g-x.g||x.id-y.id),g=t=>played.find(p=>p.team===t&&p.pos==='G'),ag=g(a),bg=g(b);
+ r.nsBox={stars:ordered.slice(0,3),featured:[a,b].map(t=>ordered.find(p=>p.team===t)).filter(Boolean),shots:[bg?.sa??null,ag?.sa??null],goalies:[ag||null,bg||null]};
+ return r;
+};
+function nsCupBracket(s){
+ const games=(s.results||[]).filter(g=>g.year===s.year&&g.playoffs);
+ let pairs=[];for(const conf of ['W','E'])for(const [a,b] of playoffSeeds(s,conf))pairs.push({a:a.id,b:b.id,conf});
+ let rounds=[];
+ for(let round=0;round<4;round++){
+  let current=pairs.map((m,i)=>{
+   let a=m.a??null,b=m.b??null,played=a===null||b===null?[]:games.filter(g=>(g.a===a&&g.b===b)||(g.a===b&&g.b===a)),wa=played.filter(g=>g.winner===a).length,wb=played.filter(g=>g.winner===b).length;
+   const live=s.playoffRound===round+1?(s.bracket||[]).find(x=>x.a===a&&x.b===b):null;
+   if(live){wa=live.wa;wb=live.wb}
+   let winner=live?.done?live.winner:wa>=4?a:wb>=4?b:null;
+   return {a,b,wa,wb,winner,done:winner!==null,conf:round===3?'F':m.conf,round,i,played};
+  });rounds.push(current);pairs=[];for(let i=0;i<current.length-1;i+=2)pairs.push({a:current[i].winner,b:current[i+1].winner,conf:current[i].conf});
+ }
+ return rounds;
+}
+const nsCloseKey=m=>m.round+':'+m.i;
+const nsCloseAbbr=(s,t)=>Number.isInteger(t)?s.teams[t]?.abbr||'TBD':'TBD';
+const nsCloseBadge=(s,t)=>Number.isInteger(t)&&s.teams[t]?crest(s.teams[t]):'<span class="nsc-null">?</span>';
+const nsCloseShort=p=>{let n=String(p?.name||'').trim().split(/\s+/);return n.length>1?n[0][0]+'. '+n.slice(1).join(' '):n[0]||'—'};
+function nsClosePickSeries(s,rounds){
+ let all=rounds.flat(),selected=all.find(m=>nsCloseKey(m)===nsClosePick&&m.a!==null&&m.b!==null);
+ if(selected)return selected;
+ let mine=all.filter(m=>m.a===s.team||m.b===s.team);
+ return mine.find(m=>!m.done&&m.a!==null&&m.b!==null)||all.find(m=>m.round===s.playoffRound-1&&!m.done&&m.a!==null&&m.b!==null)||mine.at(-1)||all.find(m=>m.a!==null&&m.b!==null);
+}
+function nsCloseSeries(s,m,selected){
+ const mine=m.a===s.team||m.b===s.team,valid=m.a!==null&&m.b!==null;
+ const row=(id,w)=>'<span class="nsc-teamrow '+(m.done&&id!==m.winner?'lost ':'')+(id===s.team?'mine':'')+'"><span>'+nsCloseAbbr(s,id)+'</span><b>'+(id===null?'–':w)+'</b></span>';
+ return '<button class="nsc-series '+(mine?'own ':'')+(selected===nsCloseKey(m)?'chosen ':'')+(m.done?'done':'')+'" '+(valid?'onclick="nsCloseSelect('+m.round+','+m.i+')"':'disabled')+' aria-label="'+nsCloseAbbr(s,m.a)+' '+m.wa+' to '+m.wb+' '+nsCloseAbbr(s,m.b)+'">'+row(m.a,m.wa)+row(m.b,m.wb)+'</button>';
+}
+function nsCloseConference(s,rounds,conf,selected){
+ return '<section class="nsc-conf"><h3>'+(conf==='W'?'WESTERN':'EASTERN')+'</h3><div class="nsc-tree">'+[0,1,2].map(r=>'<div class="nsc-col"><small>'+['R1','R2','CF'][r]+'</small><div class="nsc-matches">'+rounds[r].filter(m=>m.conf===conf).map(m=>nsCloseSeries(s,m,selected)).join('')+'</div></div>').join('')+'</div></section>';
+}
+function nsCloseBracketPanel(s,rounds,selected){
+ const m=rounds[3][0];
+ return '<section class="nsc-board"><div class="nsc-panelhead"><b>Stanley Cup bracket</b><span>Best of 7 · tap a series</span></div><div class="nsc-bracket">'+nsCloseConference(s,rounds,'W',selected)+'<section class="nsc-final"><span class="nsc-trophy">🏆</span><b>CUP FINAL</b>'+nsCloseSeries(s,m,selected)+'<small>'+(m.done?nsCloseAbbr(s,m.winner)+' wins!':'First to 4')+'</small></section>'+nsCloseConference(s,rounds,'E',selected)+'</div></section>';
+}
+function nsCloseRegularBoard(s){
+ let results=s.results.filter(r=>r.year===s.year&&!r.playoffs),day=results.at(-1)?.day,games=day===undefined?(s.schedule[s.day]||[]).map(([a,b])=>({a,b})):results.filter(r=>r.day===day);
+ return '<section class="nsc-board"><div class="nsc-panelhead"><b>League scoreboard</b><span>'+(day===undefined?'Upcoming':'Game day '+(day+1))+'</span></div><div class="nsc-league">'+games.map(g=>'<div class="nsc-leaguegame '+(g.a===s.team||g.b===s.team?'own':'')+'"><span>'+nsCloseAbbr(s,g.a)+'</span><b>'+(g.ga??'–')+'–'+(g.gb??'–')+'</b><span>'+nsCloseAbbr(s,g.b)+'</span></div>').join('')+'</div></section>';
+}
+function nsCloseFeature(s,m){
+ if(m)return {a:m.a,b:m.b,r:m.played.at(-1)||null,m};
+ const r=s.results.filter(g=>g.year===s.year&&!g.playoffs&&(g.a===s.team||g.b===s.team)).at(-1)||null,next=s.schedule[s.day]?.find(x=>x.includes(s.team));
+ return {a:r?.a??next?.[0]??s.team,b:r?.b??next?.[1]??null,r,m:null};
+}
+function nsCloseStatVal(p){return p.pos==='G'?(p.sa?(100*p.sv/p.sa).toFixed(1)+'% SV':'—'):(p.g+p.a)+' PTS'}
+function nsCloseStars(s,f){
+ const projected=!f.r,stars=f.r?.nsBox?.stars||(projected?[f.a,f.b].filter(Number.isInteger).map(t=>lines(s,t).filter(p=>p.pos!=='G').sort((a,b)=>b.ovr-a.ovr)[0]).filter(Boolean):[]);
+ if(!stars.length)return '<div class="nsc-note">No individual stats saved for this game. Sim the next game to generate a star report.</div>';
+ return stars.map((p,i)=>'<div class="nsc-star"><span class="nsc-rank">'+(projected?'★':i+1)+'</span>'+nsCloseBadge(s,p.team)+'<div><b>'+esc(nsCloseShort(p))+'</b><small>'+nsCloseAbbr(s,p.team)+' · '+p.pos+'</small></div><strong>'+esc(projected?p.ovr+' OVR':p.pos==='G'?(p.sa?p.sv+'/'+p.sa+' SV':'—'):p.g+'G '+p.a+'A')+'</strong></div>').join('');
+}
+function nsClosePair(label,a,b){return '<div class="nsc-pair"><b>'+esc(a??'—')+'</b><span>'+label+'</span><b>'+esc(b??'—')+'</b></div>'}
+function nsCloseStats(s,f,full=false){
+ let box=f.r?.nsBox,order=f.r&&f.r.a!==f.a?1:0,shots=box?.shots||[null,null],gs=box?.goalies||[null,null],pct=g=>g?.sa?(100*g.sv/g.sa).toFixed(1)+'%':'—';
+ if(!f.r){return nsClosePair('Team OVR',Number.isInteger(f.a)?strength(s,f.a).ovr:'—',Number.isInteger(f.b)?strength(s,f.b).ovr:'—')+(f.m?nsClosePair('Series wins',f.m.wa,f.m.wb):'')}
+ return nsClosePair('Shots on goal',shots[order],shots[1-order])+nsClosePair('Goalie save %',pct(gs[order]),pct(gs[1-order]))+(full?nsClosePair('Goals',order?f.r.gb:f.r.ga,order?f.r.ga:f.r.gb)+(f.m?nsClosePair('Series wins',f.m.wa,f.m.wb):''):'');
+}
+function nsCloseLeaders(s,post){
+ let rows=s.players.filter(p=>p.team!==null&&!p.minor).map(p=>({p,st:post?nsPOStats(p,s.year):p.stats})).filter(x=>x.st.gp>0);
+ let sk=rows.filter(x=>x.p.pos!=='G').sort((a,b)=>b.st.g+b.st.a-a.st.g-a.st.a||b.st.g-a.st.g),goalies=rows.filter(x=>x.p.pos==='G'&&x.st.sa>=20).sort((a,b)=>b.st.sv/b.st.sa-a.st.sv/a.st.sa);
+ let show=(label,x,value)=>'<div class="nsc-leader"><span>'+label+'</span><b>'+esc(x?nsCloseShort(x.p):'—')+'</b><strong>'+esc(value)+'</strong></div>';
+ return show('Points',sk[0],sk[0]?sk[0].st.g+sk[0].st.a:'—')+show('Goals',sk.slice().sort((a,b)=>b.st.g-a.st.g)[0],sk.length?Math.max(...sk.map(x=>x.st.g)):'—')+show('Save %',goalies[0],goalies[0]?(100*goalies[0].st.sv/goalies[0].st.sa).toFixed(1)+'%':'—');
+}
+function nsCloseDetail(s,f,post){
+ const {a,b,r,m}=f,score=id=>r?(r.a===id?r.ga:r.gb):'–',label=m?NS_PO_ROUND[m.round]:(r?'Last game':'Upcoming game'),status=m?(m.done?nsCloseAbbr(s,m.winner)+' wins '+Math.max(m.wa,m.wb)+'–'+Math.min(m.wa,m.wb):'Series '+m.wa+'–'+m.wb):r?'Game '+(r.day+1):'Regular season';
+ const team=t=>'<div class="nsc-scoreteam">'+nsCloseBadge(s,t)+'<b>'+nsCloseAbbr(s,t)+'</b></div>';
+ const scorecard='<div class="nsc-scorecard"><div class="nsc-panelhead"><b>'+label+'</b><span>'+status+'</span></div><div class="nsc-score">'+team(a)+'<div><strong>'+score(a)+'<i>:</i>'+score(b)+'</strong><small>'+(r?'FINAL'+(r.ot?' · OT':''):m?'GAME '+(m.wa+m.wb+1):'NEXT GAME')+'</small></div>'+team(b)+'</div></div>';
+ let tab=nsCloseTab,content=tab==='Leaders'?'<div class="nsc-label">'+(post?'Playoff leaders':'Season leaders')+'</div>'+nsCloseLeaders(s,post):tab==='Stats'?'<div class="nsc-label">Game statistics</div>'+nsCloseStats(s,f,true):'<div class="nsc-label">'+(r?'Three stars · last game':'Projected star players')+'</div><div class="nsc-stars">'+nsCloseStars(s,f)+'</div><div class="nsc-mini-stats">'+nsCloseStats(s,f)+'</div>';
+ return '<section class="nsc-detail">'+scorecard+'<div class="nsc-tabs">'+['Game','Stats','Leaders'].map(t=>'<button class="'+(t===tab?'chosen':'')+'" onclick="nsCloseChangeTab(\''+t+'\')">'+t+'</button>').join('')+'</div><div class="nsc-detailbody">'+content+'</div></section>';
+}
+function nsCloseHTML(s){
+ const post=s.phase==='playoffs'||(['draft','offseason'].includes(s.phase)&&s.champion!==null),rounds=post?nsCupBracket(s):[],m=post?nsClosePickSeries(s,rounds):null,f=nsCloseFeature(s,m);
+ let prior=(s.results||[]).filter(g=>g.year===s.year&&g.playoffs),partial=post&&prior.some(g=>!g.nsBox);
+ let status=post?(s.champion!==null?nsCloseAbbr(s,s.champion)+' wins the Cup':NS_PO_ROUND[Math.max(0,Math.min(3,s.playoffRound-1))]):'Regular season · '+s.day+'/84';
+ let controls=s.phase==='regular'||s.phase==='playoffs'?'<button class="primary" onclick="nsCloseSim(1)">'+(post?'Sim next playoff day':'Sim next game')+'</button><button onclick="nsCloseSim(7)">'+(post?'Sim 7 days':'Sim 7 games')+'</button>':s.phase==='draft'?'<button class="primary" onclick="nsCloseNavigate(\'Scouting & draft\')">Go to draft</button>':'<button class="primary" onclick="nsCloseNavigate(\'Dashboard\')">Offseason hub</button>';
+ const mine=rounds.flat().filter(x=>x.a===s.team||x.b===s.team).at(-1),eliminated=post&&(!mine||mine.done&&mine.winner!==s.team);
+ return '<div class="nsc-screen"><header class="nsc-header"><div class="nsc-title"><span>✦</span><div><b>'+(post?'STANLEY CUP PLAYOFFS':'NORTHSTAR · CLOSE VIEW')+'</b><small>'+s.year+'–'+String(s.year+1).slice(-2)+' · '+status+'</small></div></div><button onclick="nsCloseExit()">Exit ✕</button></header><div class="nsc-sub"><span>'+nsCloseAbbr(s,s.team)+(eliminated?' · Out':'')+'</span><span>'+(partial?'Player stats from this update onward':post?'Separate playoff stats':'Updates after each sim')+'</span><span>'+(saveOk?'Saved':'Save unavailable')+'</span></div><main class="nsc-main">'+(post?nsCloseBracketPanel(s,rounds,m?nsCloseKey(m):''):nsCloseRegularBoard(s))+nsCloseDetail(s,f,post)+'</main><footer class="nsc-footer">'+controls+'<button onclick="nsCloseNavigate(\'Stats centre\')">Stats centre</button></footer></div>';
+}
+function nsCloseSelect(r,i){nsClosePick=r+':'+i;render()}
+function nsCloseChangeTab(t){if(['Game','Stats','Leaders'].includes(t)){nsCloseTab=t;render()}}
+function nsCloseEnter(){nsCloseOpen=true;nsCloseDismiss=false;nsClosePick=null;nsCloseTab='Game';page='Game centre';closeModal();render()}
+function nsCloseExit(){nsCloseOpen=false;nsCloseDismiss=true;page='Dashboard';closeModal();render();window.scrollTo(0,0)}
+function nsCloseNavigate(p){nsCloseOpen=false;nsCloseDismiss=true;go(p)}
+function nsCloseSim(n){nsCloseOpen=true;nsCloseDismiss=false;nsClosePick=null;sim(n)}
+const nsCloseOldDash=dashboard,nsCloseOldCentre=gameCentrePage,nsCloseOldStart=startScreen,nsCloseOldRender=render,nsCloseOldGo=go,nsCloseOldPlayoffs=startPlayoffs;
+const nsCloseLaunch=()=>'<div class="nsc-launch"><button class="primary" onclick="nsCloseEnter()">'+(S.phase==='playoffs'?'Open playoff bracket':'Open close view')+' ▸</button></div>';
+dashboard=function(){return nsCloseLaunch()+nsCloseOldDash()};
+gameCentrePage=function(){return nsCloseLaunch()+nsCloseOldCentre()};
+startScreen=function(){nsCloseOpen=false;nsCloseDismiss=false;nsClosePick=null;document.documentElement.classList.remove('nsc-active');return nsCloseOldStart()};
+render=function(){
+ let active=!!S&&['Dashboard','Game centre'].includes(page)&&(nsCloseOpen||S.phase==='playoffs'&&!nsCloseDismiss);
+ document.documentElement.classList.toggle('nsc-active',active);
+ if(active){document.documentElement.style.setProperty('--brand',S.teams[S.team].color);$('app').innerHTML=nsCloseHTML(S);return}
+ return nsCloseOldRender();
+};
+go=function(p){if(!['Dashboard','Game centre'].includes(p))nsCloseOpen=false;if(p==='Game centre'&&S?.phase==='playoffs')nsCloseDismiss=false;return nsCloseOldGo(p)};
+startPlayoffs=function(s){nsCloseDismiss=false;nsClosePick=null;nsCloseTab='Game';return nsCloseOldPlayoffs(s)};
+const nsCloseOldCollect=nsCollectStats,nsCloseOldStatsCentre=nsStatsCentre;
+nsCollectStats=function(league,scope='Season'){if(league!=='NHL'||scope!=='Playoffs')return nsCloseOldCollect(league,scope);return S.players.filter(p=>p.team!==null&&!p.minor).map(p=>({id:p.id,name:p.name,pos:p.pos,club:club(S,p.team),stats:{...nsPOStats(p,S.year)}}))};
+nsStatsCentre=function(){if(nsStatsLeague!=='NHL'&&nsStatsScope==='Playoffs')nsStatsScope='Season';let html=nsCloseOldStatsCentre();if(nsStatsLeague==='NHL'){html=html.replace(/(<select onchange="nsStatsScope=this.value;render\(\)">)([\s\S]*?)(<\/select>)/,(_,a,b,c)=>a+b+'<option '+(nsStatsScope==='Playoffs'?'selected':'')+'>Playoffs</option>'+c);if(nsStatsScope==='Playoffs')html=html.replace('Showing up to 200 players.','Postseason stats cover games simulated after this update. Showing up to 200 players.')}return html};
+statsPage=nsStatsCentre;
 </script><script>startScreen();</script></body></html>
